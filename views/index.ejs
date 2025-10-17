@@ -1,0 +1,9 @@
+<%- include('includes/header') %>
+ 
+  <p>Nom actuel : <strong><%= randomName %></strong></p>
+
+  <form action="/generate" method="POST">
+    <button type="submit"> Générer un autre nom</button>
+  </form>
+
+<%- include('includes/footer') %>
